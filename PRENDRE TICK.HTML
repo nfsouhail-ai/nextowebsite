@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexto – Prendre un ticket</title>
+  <link rel="icon" href="NEXTO (64 x 64 px) (1).png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <a class="nav-logo" href="Index.HTML"><img src="Nexto logo (1).png" alt="Nexto" class="nav-logo-icon">   </a>
+    
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" style="display:none;">
+    <label for="nav-toggle" class="nav-hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+    
+    <div class="nav-links">
+      <a href="Index.HTML">Accueil</a>
+      <a href="FILE ATTENTE.HTML">File d'attente</a>
+
+      <a href="ADMIN.HTML">Admin</a>
+    </div>
+<div class="nav-actions">
+      <span class="badge badge-live">
+        <span class="tag-dot"></span> LIVE
+      </span>
+    </div>
+  </nav>
+
+  <!-- ===== MAIN ===== -->
+  <div class="page-wrapper ticket-page-bg">
+    <div class="ticket-page-inner">
+
+      <!-- Header -->
+      <div class="ticket-page-header">
+        <span class="badge badge-blue" style="margin-bottom:16px;">
+          <span class="tag-dot"></span> Service en ligne
+        </span>
+        <h1>Bienvenue sur Nexto</h1>
+        <p>Sélectionnez votre service administratif pour prendre un ticket</p>
+      </div>
+
+      <!-- Form -->
+<form action="TICKET GENER.HTML" method="get">
+        <div class="services-list">
+
+          <label class="service-option">
+            <div class="service-icon-box">🪪</div>
+            <div class="service-text">
+              <div class="service-name">Carte d'identité / Passeport</div>
+              <div class="service-info">État civil · ~15 min d'attente estimée</div>
+            </div>
+            <input type="radio" name="service" value="Carte d'identité / Passeport" required>
+          </label>
+
+          <label class="service-option">
+            <div class="service-icon-box">🚗</div>
+            <div class="service-text">
+              <div class="service-name">Permis de conduire</div>
+              <div class="service-info">Transport · ~20 min d'attente estimée</div>
+            </div>
+            <input type="radio" name="service" value="Permis de conduire">
+          </label>
+
+          <label class="service-option">
+            <div class="service-icon-box">🏠</div>
+            <div class="service-text">
+              <div class="service-name">Certificat de résidence</div>
+              <div class="service-info">Domicile · ~10 min d'attente estimée</div>
+            </div>
+            <input type="radio" name="service" value="Certificat de résidence">
+          </label>
+
+          <label class="service-option">
+            <div class="service-icon-box">📋</div>
+            <div class="service-text">
+              <div class="service-name">Impôts / Taxes</div>
+              <div class="service-info">Fiscalité · ~25 min d'attente estimée</div>
+            </div>
+            <input type="radio" name="service" value="Impôts / Taxes">
+          </label>
+
+        </div>
+
+        <!-- CTA -->
+        <div class="ticket-cta-area">
+          <button type="submit" class="btn btn-primary btn-lg" style="min-width:260px;">
+            🎫 Prendre un ticket
+          </button>
+        </div>
+      </form>
+
+      <!-- Info message -->
+      <div class="ticket-info-box">
+        <span class="ticket-info-icon">ℹ️</span>
+        <span>Veuillez patienter dans la salle d'attente après avoir pris votre ticket. Votre numéro s'affichera sur l'écran public dès que ce sera votre tour.</span>
+      </div>
+
+      <!-- Separator -->
+      <hr class="divider" style="margin:36px 0;">
+
+      <!-- Quick links -->
+      <div style="display:flex;justify-content:center;gap:16px;flex-wrap:wrap;">
+        <a href="FILE ATTENTE.HTML" class="btn btn-ghost btn-sm">📋 Voir la file d'attente</a>
+
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

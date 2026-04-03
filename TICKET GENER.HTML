@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexto – Ticket généré</title>
+  <link rel="icon" href="NEXTO (64 x 64 px) (1).png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <a class="nav-logo" href="Index.HTML"><img src="Nexto logo (1).png" alt="Nexto" class="nav-logo-icon">   </a>
+    
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" style="display:none;">
+    <label for="nav-toggle" class="nav-hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+    
+    <div class="nav-links">
+      <a href="Index.HTML">Accueil</a>
+      <a href="FILE ATTENTE.HTML">File d'attente</a>
+
+    </div>
+<div class="nav-actions">
+      <span class="badge badge-live">
+        <span class="tag-dot"></span> LIVE
+      </span>
+    </div>
+  </nav>
+
+  <!-- ===== MAIN ===== -->
+  <div class="page-wrapper generated-bg">
+    <div class="generated-inner">
+
+      <!-- Success icon -->
+      <div class="success-circle">✓</div>
+
+      <!-- Title -->
+      <h1 class="generated-heading" id="gen-title">Ticket généré</h1>
+      <p class="generated-sub" id="gen-sub">Votre ticket a été créé avec succès</p>
+
+      <!-- Ticket card -->
+      <div class="ticket-card" id="ticket-card">
+
+        <!-- Top: number -->
+        <div class="ticket-card-header">
+          <div class="ticket-number" id="ticket-number">A042</div>
+          <div class="ticket-sublabel">Numéro de ticket</div>
+        </div>
+
+        <!-- Bottom: details -->
+        <div class="ticket-card-body">
+
+          <!-- Service -->
+          <div class="ticket-service-row">
+            <div class="ticket-detail">
+              <div class="lbl">Service</div>
+              <div class="val" id="ticket-service" style="font-size:1.15rem;">Carte d'identité / Passeport</div>
+            </div>
+          </div>
+
+          <hr class="divider-dashed">
+
+          <!-- Time + position grid -->
+          <div class="ticket-detail-grid">
+            <div class="ticket-detail">
+              <div class="lbl">Heure d'émission</div>
+              <div class="val" id="ticket-time"></div>
+            </div>
+            <div class="ticket-detail">
+              <div class="lbl">Position dans la file</div>
+              <div class="val" id="ticket-position"></div> 
+            </div>
+          </div>
+
+          <hr class="divider-dashed">
+
+          <!-- Wait message -->
+          <div class="ticket-wait-box" id="ticket-wait">
+            <span>🕐</span>
+            <span>Veuillez attendre votre tour · Temps estimé : ~15 min</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Back button -->
+      <div class="back-area">
+        <a href="Index.HTML" class="btn btn-secondary btn-lg" style="min-width:260px;">
+          ← Retour à l'accueil
+        </a>
+        <p class="ticket-note">
+          Vous serez appelé lorsque ce sera votre tour.<br>
+          Gardez votre numéro de ticket bien visible.
+        </p>
+      </div>
+
+      <!-- Extra links -->
+      <div style="display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:28px;">
+        <a href="FILE ATTENTE.HTML" class="btn btn-ghost btn-sm">📋 Voir la file d'attente</a>
+
+      </div>
+
+    </div>
+  </div>
+
+
+
+
+
+</body>
+</html>

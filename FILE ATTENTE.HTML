@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexto – File d'attente</title>
+  <link rel="icon" href="NEXTO (64 x 64 px) (1).png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <a class="nav-logo" href="Index.HTML"><img src="Nexto logo (1).png" alt="Nexto" class="nav-logo-icon">   </a>
+    
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" style="display:none;">
+    <label for="nav-toggle" class="nav-hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+    
+    <div class="nav-links">
+      <a href="Index.HTML">Accueil</a>
+      <a href="PRENDRE TICK.HTML">Prendre un ticket</a>
+      <a href="FILE ATTENTE.HTML" class="active">File d'attente</a>
+
+      <a href="ADMIN.HTML">Admin</a>
+    </div>
+<div class="nav-actions">
+      <span class="badge badge-live">
+        <span class="tag-dot"></span> LIVE
+      </span>
+    </div>
+  </nav>
+
+  <!-- ===== MAIN ===== -->
+  <div class="page-wrapper queue-bg">
+    <div class="queue-inner">
+
+      <!-- Top: title + stats -->
+      <div class="queue-top">
+        <div>
+          <h1>File d'attente</h1>
+          <p>État en temps réel des tickets du service</p>
+        </div>
+        <div class="queue-stats-row">
+          <div class="q-stat accent">
+            <div class="val">1</div>
+            <div class="lbl">En cours</div>
+          </div>
+          <div class="q-stat" style="--val-color:var(--warning);">
+            <div class="val" style="color:var(--warning);">7</div>
+            <div class="lbl">En attente</div>
+          </div>
+          <div class="q-stat muted">
+            <div class="val">5</div>
+            <div class="lbl">Terminés</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Table  -->
+      <div class="queue-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Numéro</th>
+              <th>Service</th>
+              <th>Heure</th>
+              <th>Attente estimée</th>
+              <th>Statut</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="num-cell">A042</span></td>
+              <td>Impôts / Taxes</td>
+              <td class="muted">14:15</td>
+              <td class="muted">— En cours</td>
+              <td><span class="badge badge-blue"><span class="tag-dot"></span> En cours</span></td>
+            </tr>
+            <tr>
+              <td><span class="num-cell">A0138</span></td>
+              <td>Carte d'identité / Passeport</td>
+              <td class="muted">14:18</td>
+              <td class="muted">~6 min</td>
+              <td><span class="badge badge-yellow"><span class="tag-dot"></span> En attente</span></td>
+            </tr>
+            <tr>
+              <td><span class="num-cell">A0139</span></td>
+              <td>Permis de conduire</td>
+              <td class="muted">14:22</td>
+              <td class="muted">~12 min</td>
+              <td><span class="badge badge-yellow"><span class="tag-dot"></span> En attente</span></td>
+            </tr>
+            <tr>
+              <td><span class="num-cell">A0140</span></td>
+              <td>Certificat de résidence</td>
+              <td class="muted">14:25</td>
+              <td class="muted">~18 min</td>
+              <td><span class="badge badge-yellow"><span class="tag-dot"></span> En attente</span></td>
+            </tr>
+            <tr>
+              <td><span class="num-cell">A0141</span></td>
+              <td>Impôts / Taxes</td>
+              <td class="muted">14:29</td>
+              <td class="muted">~24 min</td>
+              <td><span class="badge badge-yellow"><span class="tag-dot"></span> En attente</span></td>
+            </tr>
+            <tr>
+              <td><span class="num-cell">A0142</span></td>
+              <td>Carte d'identité / Passeport</td>
+              <td class="muted">14:31</td>
+              <td class="muted">~30 min</td>
+              <td><span class="badge badge-yellow"><span class="tag-dot"></span> En attente</span></td>
+            </tr>
+            <tr>
+              <td><span class="num-cell">A0143</span></td>
+              <td>Permis de conduire</td>
+              <td class="muted">14:35</td>
+              <td class="muted">~36 min</td>
+              <td><span class="badge badge-yellow"><span class="tag-dot"></span> En attente</span></td>
+            </tr>
+            <tr>
+              <td><span class="num-cell">A0144</span></td>
+              <td>Certificat de résidence</td>
+              <td class="muted">14:38</td>
+              <td class="muted">~42 min</td>
+              <td><span class="badge badge-yellow"><span class="tag-dot"></span> En attente</span></td>
+            </tr>
+            <!-- Terminated  -->
+            <tr>
+              <td><span class="num-cell" style="color:var(--text3);">A0136</span></td>
+              <td style="color:var(--text3);">Carte d'identité / Passeport</td>
+              <td class="muted">14:10</td>
+              <td class="muted">—</td>
+              <td><span class="badge badge-gray">Terminé</span></td>
+            </tr>
+            <tr>
+              <td><span class="num-cell" style="color:var(--text3);">A040</span></td>
+              <td style="color:var(--text3);">Permis de conduire</td>
+              <td class="muted">14:05</td>
+              <td class="muted">—</td>
+              <td><span class="badge badge-gray">Terminé</span></td>
+            </tr>
+            <tr>
+              <td><span class="num-cell" style="color:var(--text3);">A039</span></td>
+              <td style="color:var(--text3);">Impôts / Taxes</td>
+              <td class="muted">14:00</td>
+              <td class="muted">—</td>
+              <td><span class="badge badge-gray">Terminé</span></td>
+            </tr>
+            <tr>
+              <td><span class="num-cell" style="color:var(--text3);">A038</span></td>
+              <td style="color:var(--text3);">Certificat de résidence</td>
+              <td class="muted">13:55</td>
+              <td class="muted">—</td>
+              <td><span class="badge badge-gray">Terminé</span></td>
+            </tr>
+            <tr>
+              <td><span class="num-cell" style="color:var(--text3);">A037</span></td>
+              <td style="color:var(--text3);">Carte d'identité / Passeport</td>
+              <td class="muted">13:50</td>
+              <td class="muted">—</td>
+              <td><span class="badge badge-gray">Terminé</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Wait info bar -->
+      <div class="queue-wait-info">
+        <span>⏳</span>
+        <span>Temps d'attente estimé pour un nouveau ticket : <strong>~48 min</strong></span>
+      </div>
+
+      <!-- Actions -->
+      <div class="queue-actions-row">
+        <a href="FILE ATTENTE.HTML" class="btn btn-primary">🔄 Actualiser</a>
+        <a href="PRENDRE TICK.HTML" class="btn btn-secondary">🎫 Prendre un ticket</a>
+
+        <a href="ADMIN.HTML" class="btn btn-ghost">⚙️ Admin Panel</a>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexto – Gestion des files d'attente</title>
+  <link rel="icon" href="NEXTO (64 x 64 px) (1).png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <a class="nav-logo" href="Index.HTML"><img src="Nexto logo (1).png" alt="Nexto" class="nav-logo-icon">   </a>
+    
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" style="display:none;">
+    <label for="nav-toggle" class="nav-hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+    
+    <div class="nav-links">
+      <a href="Index.HTML" class="active">Accueil</a>
+      <a href="ADMIN.HTML">Admin</a>
+      <a href="#fonctionnalites">Fonctionnalités</a>
+      <a href="#footer">Contact</a>
+    </div>
+<div class="nav-actions">
+      <a href="FILE ATTENTE.HTML" class="btn btn-secondary btn-sm">File d'attente</a>
+      <a href="PRENDRE TICK.HTML" class="btn btn-primary btn-sm">Commencer</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <div class="page-wrapper" style="background: radial-gradient(ellipse 80% 50% at 50% -5%, rgba(59,130,246,.12), transparent), radial-gradient(ellipse 60% 40% at 80% 60%, rgba(96,165,250,.05), transparent), var(--bg);">
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="hero-eyebrow-dot"></span>
+          Nouveau · Services Administratifs
+        </div>
+        <h1 class="hero-title">
+          Simplifiez la gestion des <span>files d'attente</span> dans votre administration
+        </h1>
+        <p class="hero-subtitle">
+          Solution moderne pour préfectures, mairies et guichets publics. Réduisez le temps d'attente et améliorez l'expérience de chaque usager.
+        </p>
+        <div class="hero-cta">
+          <a href="PRENDRE TICK.HTML" class="btn btn-primary btn-lg">🎫 Prendre un ticket</a>
+
+        
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-value">98%</div>
+            <div class="hero-stat-label">Satisfaction usager</div>
+          </div>
+          <div>
+            <div class="hero-stat-value">−40%</div>
+            <div class="hero-stat-label">Temps d'attente</div>
+          </div>
+          <div>
+            <div class="hero-stat-value">500+</div>
+            <div class="hero-stat-label">Guichets actifs</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mockup visuel  -->
+      <div class="hero-visual">
+        <div class="hero-float hero-float-top">
+          <span class="badge badge-green"><span class="tag-dot"></span> En cours</span>
+          <div class="float-row">A042 → Guichet 03</div>
+        </div>
+
+        <div class="hero-mockup">
+          <div class="mockup-header">
+            <span class="mockup-dot" style="background:#ef4444"></span>
+            <span class="mockup-dot" style="background:#f59e0b"></span>
+            <span class="mockup-dot" style="background:#22c55e"></span>
+            <span class="mockup-label">nexto · ticket actif</span>
+          </div>
+          <div class="mockup-num">A042</div>
+          <div class="mockup-info-row">
+            <div>
+              <div class="lbl">Service</div>
+              <div class="val">Carte d'identité / Passeport</div>
+            </div>
+            <div style="text-align:right">
+              <div class="lbl">Heure</div>
+              <div class="val">14:23</div>
+            </div>
+          </div>
+          <div class="mockup-progress-row">
+            <div class="prog-label">
+              <span>Position dans la file</span>
+              <span>3 / 12</span>
+            </div>
+            <div class="prog-bar"><div class="prog-fill"></div></div>
+          </div>
+        </div>
+
+        <div class="hero-float hero-float-bottom">
+          <div style="font-size:.7rem;color:var(--text3);text-transform:uppercase;letter-spacing:.05em">File d'attente</div>
+          <div class="float-stat">8 <span style="font-size:.85rem;color:var(--text2);font-weight:400">tickets</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FONCTIONNALITÉS ===== -->
+    <div id="fonctionnalites" class="features-bg">
+      <div class="section">
+        <div class="section-header">
+          <div class="section-tag">Fonctionnalités</div>
+          <h2 class="section-title">Tout ce dont vous avez besoin</h2>
+          <p class="section-sub">Des outils simples et puissants pour moderniser votre service public.</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">🎫</div>
+            <div class="feature-title">Prise de ticket rapide</div>
+            <div class="feature-desc">Interface intuitive pour une prise de ticket en quelques secondes, sans installation ni application.</div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">📡</div>
+            <div class="feature-title">Affichage en temps réel</div>
+            <div class="feature-desc">Suivez votre position dans la file d'attente en direct sur l'écran public du service.</div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">⚙️</div>
+            <div class="feature-title">Gestion admin simple</div>
+            <div class="feature-desc">Tableau de bord complet pour gérer toutes les files et appeler les usagers au guichet.</div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">⏱️</div>
+            <div class="feature-title">Réduction du temps d'attente</div>
+            <div class="feature-desc">Optimisation automatique des flux de clients pour un service fluide et efficace.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== COMMENT ÇA MARCHE ===== -->
+    <div id="comment" class="how-bg">
+      <div class="section">
+        <div class="section-header">
+          <div class="section-tag">Processus</div>
+          <h2 class="section-title">Comment ça marche</h2>
+          <p class="section-sub">En 4 étapes simples, gérez votre passage en administration.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="steps-connector"></div>
+          <div class="step-item">
+            <div class="step-num">1</div>
+            <div class="step-title">Choisir un service</div>
+            <div class="step-desc">Sélectionnez le service dont vous avez besoin parmi les options disponibles.</div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">2</div>
+            <div class="step-title">Recevoir un numéro</div>
+            <div class="step-desc">Obtenez votre numéro de ticket instantanément avec l'heure d'émission.</div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">3</div>
+            <div class="step-title">Attendre son tour</div>
+            <div class="step-desc">Suivez votre position en temps réel sur l'écran d'affichage public.</div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">4</div>
+            <div class="step-title">Être appelé</div>
+            <div class="step-desc">Dirigez-vous vers votre guichet lorsque votre numéro est annoncé.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== AVANTAGES ===== -->
+    <div class="adv-bg">
+      <div class="section">
+        <div class="section-header">
+          <div class="section-tag">Avantages</div>
+          <h2 class="section-title">Pourquoi choisir Nexto ?</h2>
+          <p class="section-sub">Une solution pensée pour les agents et pour les usagers.</p>
+        </div>
+        <div class="adv-grid">
+          <div class="adv-card">
+            <div class="adv-emoji">⚡</div>
+            <div>
+              <div class="adv-title">Gain de temps</div>
+              <div class="adv-desc">Réduisez le temps d'attente de vos clients et optimisez votre flux de travail quotidien.</div>
+            </div>
+          </div>
+          <div class="adv-card">
+            <div class="adv-emoji">📊</div>
+            <div>
+              <div class="adv-title">Organisation efficace</div>
+              <div class="adv-desc">Gérez plusieurs files d'attente simultanément avec un tableau de bord unifié.</div>
+            </div>
+          </div>
+          <div class="adv-card">
+            <div class="adv-emoji">😊</div>
+            <div>
+              <div class="adv-title">Meilleure expérience usager</div>
+              <div class="adv-desc">Offrez une expérience moderne et transparente à chaque visiteur de votre service.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== CTA BANNER ===== -->
+    <div class="cta-banner">
+      <h2>Prêt à améliorer votre service ?</h2>
+      <p>Commencez dès maintenant et transformez l'expérience de vos usagers.</p>
+      <a href="PRENDRE TICK.HTML" class="btn btn-primary btn-lg">Commencer maintenant →</a>
+    
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="nav-logo" href="Index.HTML"><img src="Nexto logo (1).png" alt="Nexto" class="nav-logo-icon">   </a>
+          <p>Solution de gestion des files d'attente pour les services administratifs publics. Simple, moderne, efficace.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <a href="PRENDRE TICK.HTML">Prendre un ticket</a>
+          <a href="FILE ATTENTE.HTML">File d'attente</a>
+
+          <a href="ADMIN.HTML">Admin Panel</a>
+        </div>
+        <div class="footer-col">
+          <h4>Liens utiles</h4>
+          <a href="#">À propos</a>
+          <a href="#">Tarifs</a>
+          <a href="#">Support</a>
+          <a href="#">Documentation</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="mailto:contact@nexto.ma">contact@nexto.ma</a>
+          <a href="tel:+212522000000">+212 5 22 00 00 00</a>
+          <a href="#">Assistance 24/7</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Nexto. Tous droits réservés.</p>
+        <p>Fait avec ❤️ pour les services publics</p>
+      </div>
+    </footer>
+  </div>
+
+
+
+</body>
+</html>

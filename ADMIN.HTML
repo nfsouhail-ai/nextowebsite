@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexto – Admin Panel</title>
+  <link rel="icon" href="NEXTO (64 x 64 px) (1).png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <a class="nav-logo" href="Index.HTML"><img src="Nexto logo (1).png" alt="Nexto" class="nav-logo-icon">   </a>
+    
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" style="display:none;">
+    <label for="nav-toggle" class="nav-hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+    
+    <div class="nav-links">
+      <a href="Index.HTML">Accueil</a>
+      <a href="PRENDRE TICK.HTML">Prendre un ticket</a>
+      <a href="FILE ATTENTE.HTML">File d'attente</a>
+
+      <a href="ADMIN.HTML" class="active">Admin</a>
+    </div>
+    <div class="nav-actions">
+      <span class="badge badge-live"><span class="tag-dot"></span> LIVE</span>
+    </div>
+  </nav>
+
+  <!-- ===== ADMIN MAIN ===== -->
+  <div class="page-wrapper admin-bg">
+    <div class="admin-inner">
+
+      <!-- Top bar -->
+      <div class="admin-topbar">
+        <div>
+          <h1>Admin Panel</h1>
+          <p>Gestion des files d'attente · Nexto</p>
+        </div>
+        <div class="admin-topbar-actions">
+          <div class="live-indicator">
+            <span class="live-dot"></span>
+            Système actif
+          </div>
+
+          <a href="FILE ATTENTE.HTML" class="btn btn-secondary btn-sm">📋 File d'attente</a>
+        </div>
+      </div>
+
+      <!-- Main grid:  -->
+      <div class="admin-main-grid">
+
+        <!-- Left: current ticket + actions -->
+        <div style="display:flex;flex-direction:column;gap:20px;">
+
+          <!-- Current info card -->
+          <div class="admin-card" id="current-card">
+            <div class="admin-card-label">Informations actuelles</div>
+            <div class="admin-num-grid">
+              <div class="admin-num-box accent">
+                <div class="n-lbl">Numéro actuel</div>
+                <div class="n-val" id="current-num">A042</div>
+              </div>
+              <div class="admin-num-box">
+                <div class="n-lbl">Guichet</div>
+                <div class="n-val">03</div>
+              </div>
+            </div>
+
+            <!-- Service info -->
+            <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-top:1px solid var(--border2);">
+              <span style="font-size:.82rem;color:var(--text2);">Service en cours</span>
+              <span class="badge badge-blue" id="current-service">Impôts / Taxes</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-top:1px solid var(--border2);">
+              <span style="font-size:.82rem;color:var(--text2);">Heure d'appel</span>
+              <span id="call-time" style="font-family:var(--ff-head);font-weight:600;font-size:.9rem;">14:35</span>
+            </div>
+          </div>
+
+          <!-- Actions card -->
+          <div class="admin-card">
+            <div class="admin-card-label">Actions</div>
+            <div class="admin-actions-col">
+              <a href="SUIVANT-ADMIN.HTML" class="admin-action-btn primary" id="next-btn">
+                → Appeler suivant
+              </a>
+              <a href="FILE ATTENTE.HTML" class="admin-action-btn danger">
+                ✕ Annuler ticket
+              </a>
+              <a href="ADMIN.HTML" class="admin-action-btn neutral">
+                ↺ Réinitialiser la file
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right:  list  -->
+        <div class="admin-card" id="queue-section">
+          <div class="queue-card-top">
+            <div class="admin-card-label" style="margin-bottom:0;">File d'attente</div>
+            <div style="display:flex;align-items:center;gap:8px;">
+              <span style="font-size:.76rem;color:var(--text3);text-transform:uppercase;letter-spacing:.07em;">En attente</span>
+<span class="queue-card-count" id="queue-count">7</span>
+            </div>
+          </div>
+
+          <div class="admin-queue-scroll" id="queue-list">
+
+            <div class="queue-item">
+              <div>
+                <div class="q-num">A043</div>
+                <div class="q-service">Carte d'identité / Passeport</div>
+              </div>
+              <div class="q-wait">
+                <span class="next-pill">Suivant</span>
+                ~12 min
+              </div>
+            </div>
+
+            <div class="queue-item">
+              <div>
+                <div class="q-num">A044</div>
+                <div class="q-service">Permis de conduire</div>
+              </div>
+              <div class="q-wait">~18 min</div>
+            </div>
+
+            <div class="queue-item">
+              <div>
+                <div class="q-num">A045</div>
+                <div class="q-service">Certificat de résidence</div>
+              </div>
+              <div class="q-wait">~24 min</div>
+            </div>
+
+            <div class="queue-item">
+              <div>
+                <div class="q-num">A046</div>
+                <div class="q-service">Impôts / Taxes</div>
+              </div>
+              <div class="q-wait">~30 min</div>
+            </div>
+
+            <div class="queue-item">
+              <div>
+                <div class="q-num">A047</div>
+                <div class="q-service">Carte d'identité / Passeport</div>
+              </div>
+              <div class="q-wait">~36 min</div>
+            </div>
+
+            <div class="queue-item">
+              <div>
+                <div class="q-num">A048</div>
+                <div class="q-service">Permis de conduire</div>
+              </div>
+              <div class="q-wait">~42 min</div>
+            </div>
+
+            <div class="queue-item">
+              <div>
+                <div class="q-num">A049</div>
+                <div class="q-service">Certificat de résidence</div>
+              </div>
+              <div class="q-wait">~48 min</div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- History table ) -->
+      <div class="admin-history">
+        <div class="admin-history-header">
+          <h3>Historique – Tickets terminés</h3>
+<span class="badge badge-gray" id="history-count">5 tickets</span>
+        </div>
+        <table class="data-table" id="history-table">
+          <thead>
+            <tr>
+              <th>Numéro</th>
+              <th>Service</th>
+              <th>Heure</th>
+              <th>Guichet</th>
+              <th>Durée</th>
+              <th>Statut</th>
+            </tr>
+          </thead>
+          <tbody id="history-tbody">
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </div>
+
+
+</body>
+</html>
